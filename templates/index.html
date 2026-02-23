@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Medical Report Classification</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>🩺 AI Medical Report Classification System</h1>
+        <p>Transformer-based NLP system for automatic medical specialty prediction</p>
+    </header>
+
+    <div class="main-content">
+
+        <!-- Left Panel -->
+        <div class="card left">
+
+            <h2>📄 Enter Medical Report</h2>
+
+            <!-- Text Input -->
+            <textarea id="reportText" placeholder="Enter medical report here..."></textarea>
+
+            <p style="text-align:center; margin:10px 0;">OR</p>
+
+            <!-- PDF Upload -->
+            <input type="file" id="pdfFile" accept="application/pdf">
+
+            <button onclick="classifyReport()">🔍 Classify Report</button>
+
+            <div class="result-box">
+                <h3>Predicted Specialty:</h3>
+                <p id="predictionResult">---</p>
+            </div>
+
+        </div>
+
+        <!-- Right Panel -->
+
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
